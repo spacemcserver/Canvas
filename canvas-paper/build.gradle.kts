@@ -26,7 +26,6 @@ dependencies {
     "api"(project(":canvas-pack"))
     "api"(project(":canvas-elements"))
     "compileOnly"("io.papermc.paper:paper-api:${property("paperVersion")}")
-    bundled("org.bstats:bstats-bukkit:${property("bstatsVersion")}")
 }
 
 tasks.named<com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar>("shadowJar") {
